@@ -4,6 +4,15 @@
   <a href="https://openreview.net/pdf?id=XtLQHlNLxy"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b.svg?style=flat" alt="ICLR 2026"></a>
 </p>
 
+## Token per second (TPS)
+
+All reported tokens-per-second (TPS) numbers are measured on a single `NVIDIA A100 80GB` GPU. Use `scripts/calculate_tps.py` to compute TPS from generation timing logs or explicit totals.
+
+```bash
+python scripts/calculate_tps.py --tokens <total_tokens> --time <total_seconds>
+python scripts/calculate_tps.py --input <path/to/generation_log.jsonl>
+```
+
 Official implementation of **Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs**.
 
 This repository provides scripts and instructions to evaluate [WINO](https://openreview.net/pdf?id=XtLQHlNLxy) on LLaDA and MMaDA.
